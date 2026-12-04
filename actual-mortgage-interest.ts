@@ -153,7 +153,9 @@ function findMortgageAccount(
 ): Result<Account> {
   const mortgage = accounts.find((a) => a.name === mortgageAccountName);
   if (!mortgage)
-    return { error: new Error(`Account '${mortgageAccountName}' not found.`) };
+    return {
+      error: new Error("Mortgage account not found; check MORTGAGE_ACCOUNT."),
+    };
   if (!mortgage.offbudget)
     console.warn(
       "⚠️ Mortgage account is on-budget; consider marking it off-budget.",
@@ -168,7 +170,9 @@ function findInterestCategory(
 ): Result<Category> {
   const cat = categories.find((c) => c.name === interestCategoryName);
   if (!cat)
-    return { error: new Error(`Category '${interestCategoryName}' not found.`) };
+    return {
+      error: new Error("Interest category not found; check INTEREST_CATEGORY."),
+    };
   return { value: cat };
 }
 
