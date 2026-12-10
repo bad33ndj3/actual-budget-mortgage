@@ -11,7 +11,7 @@
   "devDependencies": {
     "@actual-app/api": "^25.5.0",
     "@types/jest": "^30.0.0",
-    "@typescript-eslint/eslint-plugin": "^6.7.1",
+    "@typescript-eslint/eslint-plugin": "^8.74.0",
     "@typescript-eslint/parser": "^6.7.1",
     "date-fns": "^4.4.0",
     "dotenv": "^16.5.0",
